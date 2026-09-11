@@ -11,6 +11,8 @@ from app.core.config import get_settings
 from app.core.database import Base, engine, AsyncSessionLocal
 from app.services.seed import seed_if_empty
 
+import utils.transport
+import utils.session
 logger = logging.getLogger("arya")
 logging.basicConfig(level=logging.INFO)
 
